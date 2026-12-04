@@ -1,0 +1,29 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="LabirentYarismasi03:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/LabirentYarismasi03_jar</output-path>
+    <root id="archive" name="LabirentYarismasi03.jar">
+      <element id="module-output" name="LabirentYarismasi03" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-fxml/21.0.6/javafx-fxml-21.0.6-linux.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-library-linuxfs.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-library-pigpio.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-core.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-library-gpiod.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-plugin-ffm.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-plugin-gpiod.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-plugin-linuxfs.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-plugin-pigpio.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/pi4j-plugin-raspberrypi.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/slf4j-api.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/yapayZekaYazismalarim02/pi4j-4.0.1/lib/slf4j-simple.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-base/21.0.6/javafx-base-21.0.6-linux.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-controls/21.0.6/javafx-controls-21.0.6-linux.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-graphics/21.0.6/javafx-graphics-21.0.6-linux.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-base/21.0.6/javafx-base-21.0.6.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-fxml/21.0.6/javafx-fxml-21.0.6.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/sqlite-jdbc-3.45.3.0/sqlite-jdbc-3.45.3.0.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-controls/21.0.6/javafx-controls-21.0.6.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/openjfx/javafx-graphics/21.0.6/javafx-graphics-21.0.6.jar" path-in-jar="/" />
+      <element id="module-source" name="LabirentYarismasi03" />
+    </root>
+  </artifact>
+</component>
