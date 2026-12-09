@@ -12,10 +12,13 @@ import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
+import static com.soner.labirentyarismasi03.Launcher.morKablo;
 import static com.soner.labirentyarismasi03.Launcher.maviKablo;
 import static com.soner.labirentyarismasi03.Launcher.yesilKablo;
-import static com.soner.labirentyarismasi03.Launcher.sariKablo;
+
 import static com.soner.labirentyarismasi03.Launcher.turuncuKablo;
+import static com.soner.labirentyarismasi03.Launcher.kirmiziKablo;
+import static com.soner.labirentyarismasi03.Launcher.kahveKablo;
 
 public class HelloController {
     String isim="?";
@@ -37,10 +40,13 @@ public class HelloController {
 
 
     public void initialize(){
-        maviKablo.low();//bcm 5
-        yesilKablo.low();//bcm 6
-        sariKablo.low();//bcm 27
-        turuncuKablo.low();//bcm 17
+        morKablo.low();//bcm 26
+        maviKablo.low();//bcm 19
+        yesilKablo.low();//bcm 13
+
+        turuncuKablo.low();//bcm 22
+        kirmiziKablo.low();//bcm 27
+        kahveKablo.low();//bcm 17
     }//end initialize
 
 
@@ -100,10 +106,13 @@ public class HelloController {
         System.out.println("klavyeden_tus_serbest_birakildi fonksiyonu");
 
         //ROBOT DURUYOR
-        maviKablo.low();//bcm 5
-        yesilKablo.low();//bcm 6
-        sariKablo.low();//bcm 27
-        turuncuKablo.low();//bcm 17
+        morKablo.low();//bcm 26
+        maviKablo.low();//bcm 19
+        yesilKablo.low();//bcm 13
+
+        turuncuKablo.low();//bcm 22
+        kirmiziKablo.low();//bcm 27
+        kahveKablo.low();//bcm 17
     }//end klavyeden_tus_serbest_birakildi
 
 
@@ -117,34 +126,68 @@ public class HelloController {
             System.out.println("A tuşuna bastınız ...");
 
             //ROBOT SOLA GİDİYOR
-            maviKablo.low();//bcm 5
-            yesilKablo.high();//bcm 6
-            sariKablo.high();//bcm 27
-            turuncuKablo.low();//bcm 17
+            morKablo.low();//bcm 26
+            maviKablo.low();//bcm 19
+            yesilKablo.low();//bcm 13
+
+            turuncuKablo.low();//bcm 22
+            kirmiziKablo.high();//bcm 27
+            kahveKablo.low();//bcm 17
         }else if (event.getCode() == KeyCode.S){
             System.out.println("S tuşuna bastınız ...");
 
             //ROBOT GERİ GİDİYOR
-            maviKablo.high();//bcm 5
-            yesilKablo.low();//bcm 6
-            sariKablo.high();//bcm 27
-            turuncuKablo.low();//bcm 17
+            morKablo.low();//bcm 26
+            maviKablo.high();//bcm 19
+            yesilKablo.low();//bcm 13
+
+            turuncuKablo.low();//bcm 22
+            kirmiziKablo.low();//bcm 27
+            kahveKablo.low();//bcm 17
         }else if (event.getCode() == KeyCode.D){
             System.out.println("D tuşuna bastınız ...");
 
             //ROBOT SAĞA GİDİYOR
-            maviKablo.high();//bcm 5
-            yesilKablo.low();//bcm 6
-            sariKablo.low();//bcm 27
-            turuncuKablo.high();//bcm 17
+            morKablo.low();//bcm 26
+            maviKablo.low();//bcm 19
+            yesilKablo.low();//bcm 13
+
+            turuncuKablo.high();//bcm 22
+            kirmiziKablo.low();//bcm 27
+            kahveKablo.low();//bcm 17
         }else if (event.getCode() == KeyCode.W){
             System.out.println("W tuşuna bastınız ...");
 
             // ROBOT İLERİ GİDİYOR
-            maviKablo.low();//bcm 5
-            yesilKablo.high();//bcm 6
-            sariKablo.low();//bcm 27
-            turuncuKablo.high();//bcm 17
+            morKablo.high();//bcm 26
+            maviKablo.low();//bcm 19
+            yesilKablo.low();//bcm 13
+
+            turuncuKablo.low();//bcm 22
+            kirmiziKablo.low();//bcm 27
+            kahveKablo.low();//bcm 17
+        } else if (event.getCode() == KeyCode.O) {
+            System.out.println("O tuşuna bastınız ...");
+
+            // ROBOT SOLA YENGEÇ HAREKETİ YAPIYOR
+            morKablo.low();//bcm 26
+            maviKablo.low();//bcm 19
+            yesilKablo.high();//bcm 13
+
+            turuncuKablo.low();//bcm 22
+            kirmiziKablo.low();//bcm 27
+            kahveKablo.low();//bcm 17
+        } else if (event.getCode() == KeyCode.P) {
+            System.out.println("P tuşuna bastınız ...");
+
+            // ROBOT SAĞA YENGEÇ HAREKETİ YAPIYOR
+            morKablo.low();//bcm 26
+            maviKablo.low();//bcm 19
+            yesilKablo.low();//bcm 13
+
+            turuncuKablo.low();//bcm 22
+            kirmiziKablo.low();//bcm 27
+            kahveKablo.high();//bcm 17
         }//end else
 
 //YÖN TUŞLARINI LAPTAP DA KULLANABİLDİK AMA RASPBERY DE KULLANAMADIK

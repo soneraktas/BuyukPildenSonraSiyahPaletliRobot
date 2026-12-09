@@ -13,11 +13,21 @@ import com.pi4j.io.gpio.digital.DigitalState;
 public class Launcher {
     static Context pi4j = null;
     static final String DB_URL = "jdbc:sqlite:/home/soner/LabirentVeritabani/yarismacilar.db";
-
+/*
+    //buraı pi3 için
     static DigitalOutput maviKablo=null;
     static DigitalOutput yesilKablo=null;
     static DigitalOutput sariKablo=null;
     static DigitalOutput turuncuKablo=null;
+*/
+    //buraı pi5 için
+    static DigitalOutput morKablo=null;
+    static DigitalOutput maviKablo=null;
+    static DigitalOutput yesilKablo=null;
+
+    static DigitalOutput turuncuKablo=null;
+    static DigitalOutput kirmiziKablo=null;
+    static DigitalOutput kahveKablo=null;
 
     public static void main(String[] args) {
         veritabaniOlustur();
@@ -29,36 +39,36 @@ public class Launcher {
 
             // Pini yapılandır ve oluştur
             var config1 = DigitalOutput.newConfigBuilder(pi4j)
-                    .id("in1" + 17)
-                    .name("turuncu" + 17)
-                    .bcm(17)
+                    .id("in1" + 26)
+                    .name("mor" + 26)
+                    .bcm(26)
                     .shutdown(DigitalState.LOW)// Uygulama kapanış güvenliği
                     .initial(DigitalState.LOW) // İlk açılış güvenliği
                     .build();
 
-            turuncuKablo = pi4j.create(config1);
+            morKablo = pi4j.create(config1);
             // ------------------------------------------------------------------------------------------
 
 
             // Pini yapılandır ve oluştur
             var config2 = DigitalOutput.newConfigBuilder(pi4j)
-                    .id("in2" + 27)
-                    .name("sari" + 27)
-                    .bcm(27)
+                    .id("in2" + 19)
+                    .name("mavi" + 19)
+                    .bcm(19)
                     .shutdown(DigitalState.LOW)// Uygulama kapanış güvenliği
                     .initial(DigitalState.LOW) // İlk açılış güvenliği
                     .build();
 
-            sariKablo = pi4j.create(config2);
+            maviKablo = pi4j.create(config2);
             // ------------------------------------------------------------------------------------------
 
 
 
             // Pini yapılandır ve oluştur
             var config3 = DigitalOutput.newConfigBuilder(pi4j)
-                    .id("in3" + 6)
-                    .name("yesil" + 6)
-                    .bcm(6)
+                    .id("in3" + 13)
+                    .name("yesil" + 13)
+                    .bcm(13)
                     .shutdown(DigitalState.LOW)// Uygulama kapanış güvenliği
                     .initial(DigitalState.LOW) // İlk açılış güvenliği
                     .build();
@@ -70,17 +80,43 @@ public class Launcher {
 
             // Pini yapılandır ve oluştur
             var config4 = DigitalOutput.newConfigBuilder(pi4j)
-                    .id("in4" + 5)
-                    .name("LED Pin " + 5)
-                    .bcm(5)
+                    .id("in4" + 22)
+                    .name("turuncu" + 22)
+                    .bcm(22)
                     .shutdown(DigitalState.LOW)// Uygulama kapanış güvenliği
                     .initial(DigitalState.LOW) // İlk açılış güvenliği
                     .build();
 
-            maviKablo = pi4j.create(config4);
+            turuncuKablo = pi4j.create(config4);
             // ------------------------------------------------------------------------------------------
 
 
+
+            // Pini yapılandır ve oluştur
+            var config5 = DigitalOutput.newConfigBuilder(pi4j)
+                    .id("in5" + 27)
+                    .name("kirmizi" + 27)
+                    .bcm(27)
+                    .shutdown(DigitalState.LOW)// Uygulama kapanış güvenliği
+                    .initial(DigitalState.LOW) // İlk açılış güvenliği
+                    .build();
+
+            kirmiziKablo = pi4j.create(config5);
+            // ------------------------------------------------------------------------------------------
+
+
+
+            // Pini yapılandır ve oluştur
+            var config6 = DigitalOutput.newConfigBuilder(pi4j)
+                    .id("in6" + 17)
+                    .name("kahve" + 17)
+                    .bcm(17)
+                    .shutdown(DigitalState.LOW)// Uygulama kapanış güvenliği
+                    .initial(DigitalState.LOW) // İlk açılış güvenliği
+                    .build();
+
+            kahveKablo = pi4j.create(config6);
+            // ------------------------------------------------------------------------------------------
 
 
         }catch (Exception e){
